@@ -2,7 +2,7 @@
 
 An AI-powered interview preparation kit designed to help students prepare for software developer roles using source-grounded AI.
 
-**Developed as part of:** Batch 2 – Advanced Generative AI Module
+**Developed as part of:** Def-Space Winter Internship 2026- 2027 Batch 2 – Advanced Generative AI Module
 
 ## Project Overview
 
